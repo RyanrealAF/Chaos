@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio → MIDI Converter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#00b8d4', // Professional Teal Blue
+              darkbg: '#1a1a1a', // Dark charcoal for main background
+              cardbg: '#2a2a2a', // Slightly lighter for panels
+              inputbg: '#3a3a3a', // Even lighter for inputs
+              secondarytext: '#b0b0b0', // Light grey for labels
+              successColor: '#4CAF50', // Muted green for success
+              errorColor: '#F44336', // Muted red for error
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+</head>
+<body class="bg-darkbg text-primary min-h-screen flex items-center justify-center p-4 font-['Courier_New',_monospace]">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

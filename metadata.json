@@ -1,0 +1,5 @@
+{
+  "name": "Audio to MIDI Converter",
+  "description": "A client-side web application to convert audio tracks to MIDI triggers for visual synchronization, with a masculine recording studio aesthetic.",
+  "requestFramePermissions": []
+}
